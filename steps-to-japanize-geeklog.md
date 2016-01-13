@@ -1,6 +1,6 @@
 # Geeklog日本語バージョンを作成するための手順
 
-1. staticpagesプラグインのテンプレートにパッチをあてる:
+1. staticpagesプラグインの4つのテンプレートにパッチをあてる:
    - admin/editor.thtml
    - admin/editor_advanced.thtml
    - centerblock.thtml
