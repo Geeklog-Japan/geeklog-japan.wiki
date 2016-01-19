@@ -19,7 +19,7 @@
 6. layout/全テーマで以下の作業をする。
    - admin/storyディレクトリにstoryeditor.japanese_utf-8.thtml, storyeditor_advanced.japanese_utf-8.thtmlを追加する。
    - custommenuディレクトリを追加する。
-   - header.thtmlにパッチをあてる。
+   - header.thtmlにパッチをあてる。japanize-2.1.1以降を使う場合、{welcome_msg}を{welcome_msg_jp}に変更する必要はなくなった。
 
 7. 日本語版独自のテーマ(バージョン2.1.1の時点では、horizon)テーマを追加する。
 
